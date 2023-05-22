@@ -4,7 +4,7 @@
 + [[Presentation](https://indico.cern.ch/event/1216136/#3-updates-on-seeding-studies)] Additional results on cluster splitting reduction.
 
 ##### Seeding in (U,V) coordinates
-+ [[Presentation](https://indico.cern.ch/event/1275322/#7-study-of-seeding-algorithm)]First study on using wafer/cell (u/v) coordinates to perform the seeding, starting from ROIs. First time algorithm performance was measured using the full ROI chain.
++ [[Presentation](https://indico.cern.ch/event/1275322/#7-study-of-seeding-algorithm)] First study on using wafer/cell (u/v) coordinates to perform the seeding, starting from ROIs. First time algorithm performance was measured using the full ROI chain.
 
 ##### Framework
 + [[Presentation](https://indico.cern.ch/event/1255352/#3-general-framework-developmen)] First presentation about the computational framework. Introduction to the event displays.
