@@ -2,12 +2,16 @@
 ##### Implementing Python chain and reducing cluster splitting
 + [[Presentation](https://indico.cern.ch/event/1164329/#3-seeding-studies)] Implementation of full Stage2 reconstruction chain with Python. First results on reducing cluster splitting.
 + [[Presentation](https://indico.cern.ch/event/1216136/#3-updates-on-seeding-studies)] Additional results on cluster splitting reduction.
++ [[Presentation](https://indico.cern.ch/event/1279533/contributions/5378704/attachments/2635715/4559812/ClusterSize_April23.pdf)] Description of workflow for the clustering size studies, with a few preliminary results for both 0 and 200 PU.
 
 ##### Seeding in (U,V) coordinates
 + [[Presentation](https://indico.cern.ch/event/1275322/#7-study-of-seeding-algorithm)] First study on using wafer/cell (u/v) coordinates to perform the seeding, starting from ROIs. First time algorithm performance was measured using the full ROI chain.
 
 ##### Framework
 + [[Presentation](https://indico.cern.ch/event/1255352/#3-general-framework-developmen)] First presentation about the computational framework. Introduction to the event displays.
+
+##### General
++ [[Presentation](https://indico.cern.ch/event/1243605/contributions/5226206/attachments/2580807/4451309/ClusterSize.pdf)] First presentation on the cluster size studies, describing the goal and general procedure. Some very preliminary results on 0PU samples were also included.
 
 ### Posters
 
