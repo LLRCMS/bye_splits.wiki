@@ -21,3 +21,4 @@
 ### Conferences
 
 + [[CHEP 2023](https://indico.jlab.org/event/459/contributions/11376/)] "Cluster reconstruction in the HGCAL at the Level 1 trigger"
++ PyHEP 2023 ([coming soon](https://indico.cern.ch/event/1252095/timetable/#15-standalone-framework-for-th))
