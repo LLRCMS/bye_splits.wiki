@@ -17,8 +17,10 @@
 ### Posters
 + [[CMS Week 2023](https://cms-mgt-conferences.web.cern.ch/conferences/pres_display.aspx?cid=3490&pid=26726)] "Standalone framework for the study of clustering in the HGCAL at the L1 trigger"
 + [[EPS-HEP 2023](https://indico.desy.de/event/34916/contributions/147848/)] "Design of the CMS High Granularity Calorimeter trigger primitive generator system"
++ [[IPRD 2023] (https://indico.cern.ch/event/1264216/contributions/5545511/)] "Design of the CMS High Granularity Calorimeter trigger primitive generator system"
 
 ### Conferences
 
 + [[CHEP 2023](https://indico.jlab.org/event/459/contributions/11376/)] "Cluster reconstruction in the HGCAL at the Level 1 trigger"
++ [[IPRD 2023](https://indico.cern.ch/event/1264216/contributions/5548236/)] "Design of the CMS High Granularity Calorimeter trigger primitive generator system"
 + PyHEP 2023 ([coming soon](https://indico.cern.ch/event/1252095/timetable/#15-standalone-framework-for-th))
