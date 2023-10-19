@@ -23,4 +23,4 @@
 
 + [[CHEP 2023](https://indico.jlab.org/event/459/contributions/11376/)] "Cluster reconstruction in the HGCAL at the Level 1 trigger"
 + [[IPRD 2023](https://indico.cern.ch/event/1264216/contributions/5548236/)] "Design of the CMS High Granularity Calorimeter trigger primitive generator system"
-+ [[PyHEP 2023](https://indico.cern.ch/event/1252095/timetable/#15-standalone-framework-for-th)] "Standalone framework for the emulation of HGCAL firmware trigger primitives in the CMS online trigger system"
++ [[PyHEP 2023](https://indico.cern.ch/event/1252095/timetable/#15-standalone-framework-for-th)] "Standalone framework for the emulation of HGCAL firmware trigger primitives in the CMS online trigger system" ([doi](https://zenodo.org/records/10001296))
