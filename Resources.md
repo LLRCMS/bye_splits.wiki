@@ -13,6 +13,7 @@
 ##### Cluster size studies
 + [[Presentation](https://indico.cern.ch/event/1243605/contributions/5226206/attachments/2580807/4451309/ClusterSize.pdf)] First presentation on the cluster size studies, describing the goal and general procedure. Some very preliminary results on 0PU samples were also included.
 + [[Presentation](https://indico.cern.ch/event/1279533/contributions/5378704/attachments/2635715/4559812/ClusterSize_April23.pdf)] Description of workflow for the clustering size studies, with a few preliminary results for both 0 and 200 PU.
++ [[Presentation](https://indico.cern.ch/event/1349058/contributions/5681635/attachments/2757462/4801310/ClusterSize_Nov23.pdf)] Update on 3D Cluster Size Optimization in the CMS HGCAL TPG System
 
 ### Posters
 + [[CMS Week 2023](https://cms-mgt-conferences.web.cern.ch/conferences/pres_display.aspx?cid=3490&pid=26726)] "Standalone framework for the study of clustering in the HGCAL at the L1 trigger"
